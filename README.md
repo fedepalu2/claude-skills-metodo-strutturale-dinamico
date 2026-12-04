@@ -1,5 +1,7 @@
 # Metodo Strutturale Dinamico Skill for Claude
 
+For the consolidated repository with maintained Codex and Claude variants, see [Metodo Strutturale Dinamico Skills](https://github.com/fedepalu2/metodo-strutturale-dinamico). This repository preserves the standalone Claude-compatible implementation.
+
 Claude-compatible skill for applying the Metodo Strutturale Dinamico (MSD) to complex problems, decisions, projects, conflicts, strategies, research questions, and personal or work choices.
 
 The skill guides Claude through explicit verification gates:
